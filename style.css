@@ -947,7 +947,8 @@ section h2 {
 
     .nav {
         position: static;
-        transform: none;
+        transform: translateY(15px);
+
 
         order: 3;
         width: 100%;
