@@ -1162,5 +1162,7 @@ section h2 {
 
     .week-price {
         text-align: right;
+        margin: 0;
+        line-height: 1.4;
     }
 }
