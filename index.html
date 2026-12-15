@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kick & Fitness きみそら | キックボクシングジム</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ヘッダー -->
+    <header class="header">
+        <a href="index.html" class="logo">
+            きみそら
+            <span>Kick & Fitness</span>
+        </a>
+
+        <nav class="nav">
+            <a href="#about">ABOUT</a>
+            <a href="#price">PRICE</a>
+            <a href="#access">ACCESS</a>
+        </nav>
+
+        <a href="trial.html" class="header-button">
+            体験予約
+        </a>
+    </header>
+
+
+    <main>
+
+        <!-- メインビジュアル -->
+        <section class="hero">
+
+            <!-- スライド画像 -->
+            <div class="hero-slides">
+
+                <div class="hero-slide active"
+                     style="background-image: url('images/hero.jpg');">
+                </div>
+
+                <div class="hero-slide"
+                     style="background-image: url('images/hero2.jpg');">
+                </div>
+
+                <!-- <div class="hero-slide"
+                     style="background-image: url('images/hero3.jpg');">
+                </div> -->
+
+            </div>
+
+            <!-- キャッチコピー -->
+            <div class="hero-content">
+
+                <p class="hero-subtitle">
+                    TRAIN HARD. LIVE STRONG.
+                </p>
+
+                <h1>
+                    限界を超えろ。<br>
+                    <span>自分を変える一歩を。</span>
+                </h1>
+
+                <p class="hero-description">
+                    初心者から始める、新しい自分への挑戦。
+                    キックボクシングで心も身体も鍛えよう。
+                </p>
+
+                <a href="trial.html" class="main-button">
+                    無料体験に申し込む →
+                </a>
+
+            </div>
+
+            <!-- スライド番号 -->
+            <div class="hero-indicator">
+                <span class="current-slide">01</span>
+                <span class="indicator-line"></span>
+                <span>02</span>
+            </div>
+
+        </section>
+
+
+        <!-- ジム紹介 -->
+        <section class="about" id="about">
+
+            <p class="section-subtitle">ABOUT US</p>
+
+            <h2>自分を変える場所。</h2>
+
+            <p>
+                キックボクシングを通じて、
+                健康的で充実した毎日を。
+                初心者の方も安心して始められます。
+            </p>
+
+        </section>
+
+
+        <!-- 料金 -->
+        <section class="price" id="price">
+
+            <p class="section-subtitle">PRICE</p>
+
+            <h2>料金・コース</h2>
+
+            <p>あなたに合ったトレーニングを。</p>
+
+            <a href="price.html" class="main-button">
+                料金・コースはこちら →
+            </a>
+
+        </section>
+
+
+        <!-- アクセス -->
+        <section class="access" id="access">
+
+            <p class="section-subtitle">ACCESS</p>
+
+            <h2>アクセス</h2>
+
+            <a href="access.html" class="main-button">
+                ジムの所在地や営業時間 →
+            </a>
+
+        </section>
+
+
+        <!-- 体験予約 -->
+        <section class="contact" id="contact">
+
+            <p class="section-subtitle">FREE TRIAL</p>
+
+            <h2>まずは無料体験から。</h2>
+
+            <a href="trial.html" class="main-button">
+                体験予約はこちら →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- フッター -->
+    <footer class="footer">
+        <p>© 2026 FIGHT CLUB KICKBOXING GYM</p>
+    </footer>
+
+
+    <!-- スライドショー制御 -->
+    <script>
+        const slides = document.querySelectorAll(".hero-slide");
+        const currentSlide = document.querySelector(".current-slide");
+
+        let slideIndex = 0;
+
+        function changeSlide() {
+
+            slides[slideIndex].classList.remove("active");
+
+            slideIndex = (slideIndex + 1) % slides.length;
+
+            slides[slideIndex].classList.add("active");
+
+            currentSlide.textContent =
+                String(slideIndex + 1).padStart(2, "0");
+        }
+
+        setInterval(changeSlide, 5000);
+    </script>
+
+</body>
+</html>
