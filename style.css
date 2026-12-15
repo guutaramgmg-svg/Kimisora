@@ -955,6 +955,8 @@ section h2 {
         flex-wrap: wrap;
         gap: 12px 20px;
         align-items: center;
+
+        margin-top: -15px;
     }
 
     .nav a {
