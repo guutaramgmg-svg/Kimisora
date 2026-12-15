@@ -1154,6 +1154,12 @@ section h2 {
         font-size: 22px;
     }
 
+    .month-info {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
     .week-price {
         text-align: right;
     }
