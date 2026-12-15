@@ -1153,4 +1153,8 @@ section h2 {
     .price-contact h2 {
         font-size: 22px;
     }
+
+    .week-price {
+        text-align: right;
+    }
 }
