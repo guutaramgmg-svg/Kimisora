@@ -770,10 +770,10 @@ section h2 {
     letter-spacing: 4px;
 }
 
-.access-hero-content > p:last-child {
+/* .access-hero-content > p:last-child {
     color: rgba(255,255,255,.85);
     font-size: 14px;
-}
+} */
 
 .access-info {
     padding: 75px 10%;
