@@ -337,7 +337,7 @@ section h2 {
     padding: 30px 10%;
     background:
         linear-gradient(90deg, rgba(23,59,80,.88), rgba(23,59,80,.55)),
-        url("images/hero.jpg") center 45% / cover;
+        url("images/main.jpg") center 45% / cover;
     border-bottom: 4px solid var(--main);
     color: var(--white);
 }
@@ -467,31 +467,30 @@ section h2 {
 
 .price-hero {
     min-height: 190px;
-    padding: 35px 10%;
     display: flex;
-    flex-direction: column;
-    justify-content: center;
     align-items: center;
-    background: linear-gradient(135deg, #DDF4FA, #F7FCFE);
-    border-bottom: 1px solid var(--line);
-    text-align: center;
+    padding: 30px 10%;
+    background:
+        linear-gradient(90deg, rgba(23,59,80,.88), rgba(23,59,80,.55)),
+        url("images/main.jpg") center 45% / cover;
+    border-bottom: 4px solid var(--main);
+    color: var(--white);
 }
 
 .price-hero h1 {
-    margin: 8px 0;
-    color: var(--navy);
-    font-size: 34px;
+    margin: 6px 0;
+    color: var(--white);
+    font-size: 30px;
+    letter-spacing: 1px;
 }
 
 .price-hero p:last-child {
-    color: var(--muted);
+    color: rgba(255,255,255,.85);
     font-size: 14px;
 }
 
 .price-section {
-    padding: 65px 10%;
-    background: var(--main-light);
-    color: var(--navy);
+    color: #9BE7F5;
 }
 
 .price-heading {
@@ -765,29 +764,32 @@ section h2 {
 ========================= */
 
 .access-hero {
-    min-height: 280px;
+    min-height: 190px;
     display: flex;
     align-items: center;
-    justify-content: center;
-    padding: 30px 7%;
+    padding: 30px 10%;
     background:
-        linear-gradient(rgba(23,59,80,.78), rgba(23,59,80,.58)),
-        url("images/hero.jpg") center / cover;
-    text-align: center;
+        linear-gradient(90deg, rgba(23,59,80,.88), rgba(23,59,80,.55)),
+        url("images/main5.jpg") center 45% / cover;
+    border-bottom: 4px solid var(--main);
     color: var(--white);
 }
 
 .access-hero h1 {
-    margin: 10px 0;
+    margin: 6px 0;
     color: var(--white);
-    font-size: 42px;
-    letter-spacing: 4px;
+    font-size: 30px;
+    letter-spacing: 1px;
 }
 
-/* .access-hero-content > p:last-child {
+.access-hero .section-subtitle {
+    color: #9BE7F5;
+}
+
+.access-hero p:last-child {
     color: rgba(255,255,255,.85);
     font-size: 14px;
-} */
+}
 
 .access-info {
     padding: 75px 10%;
