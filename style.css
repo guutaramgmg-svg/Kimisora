@@ -44,6 +44,20 @@ a {
     color: inherit;
 }
 
+.about {
+    padding-bottom: 10px;
+}
+.price {
+    padding-bottom: 10px;
+}
+.access {
+    padding-bottom: 10px;
+}
+.contact {
+    padding-bottom: 10px;
+}
+
+
 /* =========================
    HEADER
 ========================= */
